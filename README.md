@@ -1,3 +1,23 @@
+<p align="center"><img src="docs/banner.svg" alt="ElRobot House Helper" width="100%"></p>
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"> <img src="https://img.shields.io/badge/LeRobot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=white" alt="LeRobot"> <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge" alt="MCP"></p>
+
+<p align="center">
+<img src="docs/media/elrobot-hackathon.webp" width="100%" alt="Three demos on the real arm (48-hour team hackathon, Berlin)" title="Three demos on the real arm (48-hour team hackathon, Berlin)">
+<br><sub>Three demos on the real arm (48-hour team hackathon, Berlin)</sub></p>
+
+## At a glance
+
+```mermaid
+flowchart LR
+n0["Request"] --> n1["AI agent"] --> n2["Robot tools over MCP"]
+n3["Cameras"] --> n1
+n2 --> n4["Station server"] --> n5["ElRobot arm"]
+n5 --> n3
+classDef s fill:#eef2ff,stroke:#6366f1,stroke-width:2px,color:#111827
+class n0,n1,n2,n3,n4,n5 s
+```
+
 # ElRobot hackathon: autonomous house helper
 
 ## Demo videos
