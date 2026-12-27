@@ -1,12 +1,16 @@
-<img src="docs/media/header.webp" width="100%" alt="ElRobot. A desk-tidying robot arm, built in 48 hours in Berlin.">
+<img src="docs/media/header.webp" width="100%" alt="ElRobot. A robot arm that tidies a desk. Built in 48 hours in Berlin.">
 
-**Put a pen on the desk and this arm finds it, picks it up and drops it in a box.** Nobody steers it. We gave it one camera, eight motors and a weekend.
+ElRobot is a real robot arm that tidies a desk. It uses a camera to find an object, picks it up, and takes a new photo to check that it worked. We built it in 48 hours at HackLab Berlin.
 
 [Watch the films](#films) · [Slides](https://htmlpreview.github.io/?https://github.com/Sushruths04/elrobot-hackathon/blob/main/presentation/slides.html) · [Presentation video](https://github.com/Sushruths04/elrobot-hackathon/releases/download/submission-2026-11-22/Autonomous_House_Helper_Presentation_1080p.mp4)
 
+<img src="docs/media/tissue-and-sweep.webp" width="100%" alt="The arm pulls a tissue out of an open pack, then sweeps coffee beans across the desk with it">
+
+<sub>Real robot, sped up. The film joins two separate runs: pulling out the tissue ([film](presentation/videos/final_032056.mp4)) and sweeping up the beans ([film](presentation/videos/wipe_024526.mp4)). A few beans stayed on the table.</sub>
+
 ## How it works
 
-<img src="docs/media/how-it-works.webp" width="100%" alt="1. Look: A camera sees the desk. A vision model names the object. 2. Aim: Its position is turned into millimetres on the table. 3. Grab: The arm moves in. The motor tells if it holds something. 4. Check: A new photo shows if it worked. If not, it tries again.">
+<img src="docs/media/how-it-works.webp" width="100%" alt="Look: A camera sees the desk. A vision model names the object. Aim: Its position is turned into millimetres on the table. Act: The arm moves in. The motor tells if it holds something. Check: A new photo shows if it worked. If not, it tries again.">
 
 ## What it can do
 
@@ -14,6 +18,9 @@
 |---|---|
 | Pens and markers into a box | Works. The fastest logged run took 23 seconds. |
 | Bottle caps | Works. The arm holds a duster with a magnet inside, and the caps jump onto it. |
+| Pulling out a tissue | Works. The camera notices an empty grip and the arm tries again. |
+| Sweeping up coffee beans | Mostly works. It moves the pile aside, but a few beans stay behind. |
+| Tissue and sweeping in one go | Not solved. In the full run the pack was pushed into the beans. |
 | Stacking LEGO bricks | Not reliable yet. It placed one brick well, then small position errors got in the way. |
 
 These come from a small number of runs, so they show what is possible, not a success rate. [Every run, including the misses](docs/RESULTS.md)
